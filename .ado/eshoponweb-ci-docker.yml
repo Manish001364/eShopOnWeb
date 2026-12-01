@@ -7,9 +7,9 @@ resources:
 
 variables:
   azureServiceConnection: 'azure subs'
-  subscriptionId: 'YOUR-SUBSCRIPTION-ID'
-  resourceGroup: 'rg-az400-container-NAME'
-  location: 'centralus'
+  subscriptionId: 'd61c2d5c-4f9a-4911-a78d-c845d3c202c2'
+  resourceGroup: 'AZ400-RG167909672'
+  location: 'westus2'
 
 stages:
 - stage: Build
